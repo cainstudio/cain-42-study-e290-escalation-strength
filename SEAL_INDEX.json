@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e290-escalation-strength-2026-11-25": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e290-escalation-strength-2026-11-25/",
+   "decision_id": "fd_849a1ab86058458c82002cc4",
+   "ip_flagged": 0,
+   "merkle_root": "64a2c3c527ca38c90994a6e5b3f2a2668baae673540a1303d5fc788a4730896f",
+   "seal_label": "OMEGA-000000245",
+   "seal_number": 245,
+   "sealed_at": "2026-11-25T15:17:14Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e290_offline.py: exit 0 \u00b7 {\"schema\": \"cain42.e290.verify.v1\", \"checks\": 19, \"passed\": 19, \"failed\": [], \"verdict\": \"ESCALATION_STRENGTH_SUPPORTED\", \"external_review\": \"NOT_OBTAINED\"}"
+  }
+ }
+}
